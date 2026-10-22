@@ -1,6 +1,6 @@
 # Sapling progression
 
-### Not every wood type is available from the start — each one unlocks the next.
+Not every wood type is available from the start — each one unlocks the next.
 
 Breaking a leaf block has a **small chance** to drop the sapling of the *next* wood type, **in addition to** its usual drops.
 

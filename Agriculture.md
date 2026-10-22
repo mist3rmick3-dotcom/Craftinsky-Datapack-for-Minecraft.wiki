@@ -21,3 +21,43 @@
 ### <img width="32" height="32" alt="nh" src="https://github.com/user-attachments/assets/6f2fb109-5565-462d-ae62-795dbddf0b68" /> Netherite hoe.
 <img width="512" height="207" alt="Netherite_hoe" src="https://github.com/user-attachments/assets/8bbdd7d0-3204-4e92-a5cc-6c3d40b29ee2" />
 
+## Glow Berries
+
+There are no lush caves in a Skyblock world, so glow berries come from **witches**:
+
+1. Kill witches — they drop **glowstone dust** (more with Looting).
+2. Grow a **sweet berry bush** (sweet berries from a stone hoe on short grass).
+3. Wait until the bush is fully grown.
+4. Harvest it while holding **glowstone dust** in your main hand.
+5. The harvested sweet berries turn into **glow berries** — one glowstone dust is consumed.
+
+> [!NOTE]
+> The dust must be in your main hand: without it, the bush gives regular sweet berries.
+
+<img width="512" height="256" alt="2026-10-22_23 40 06" src="https://github.com/user-attachments/assets/7411a756-1f21-4dbc-961f-26bdb11acfe4" />
+<img width="512" height="256" alt="2026-10-22_23 40 34" src="https://github.com/user-attachments/assets/3e31fe77-90c4-40ea-8282-a0af8fccfe28" />
+
+
+
+## Moss
+
+Glow berries are also the key to moss: apply one **under a stone block**, then let it work.
+
+1. Place a **stone block** (regular stone only).
+2. Apply a **glow berry** on its underside — a cave vines block appears.
+3. **Look at the cave vines** (within 7 blocks) to start the conversion.
+4. After **5 minutes**, the stone turns into a **pale moss block**.
+5. After **5 more minutes** (10 in total), the pale moss turns into a **moss block**.
+
+Falling spore particles, a splash sound and moss sounds mark each step.
+
+> [!IMPORTANT]
+> The process stops if the cave vines or the block above them disappear, or if the chunk is unloaded.
+
+> [!TIP]
+> Look at the **cave vines** to start the process.
+<img width="512" height="256" alt="2026-10-22_23 45 58" src="https://github.com/user-attachments/assets/39e859f0-665d-4bb2-9229-eef78158375e" />
+<img width="512" height="256" alt="2026-10-22_23 52 08" src="https://github.com/user-attachments/assets/114b0303-f5db-4815-93ff-103e0dbb9c02" />
+<img width="512" height="256" alt="2026-10-22_23 59 11" src="https://github.com/user-attachments/assets/752b8675-f002-4297-851d-b648c4dd7e38" />
+
+

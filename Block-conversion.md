@@ -19,3 +19,6 @@ Falling spore particles, a splash sound and moss sounds mark each step.
 <img width="512" height="256" alt="2026-10-22_23 52 08" src="https://github.com/user-attachments/assets/114b0303-f5db-4815-93ff-103e0dbb9c02" />
 <img width="512" height="256" alt="2026-10-22_23 59 11" src="https://github.com/user-attachments/assets/752b8675-f002-4297-851d-b648c4dd7e38" />
 
+
+
+

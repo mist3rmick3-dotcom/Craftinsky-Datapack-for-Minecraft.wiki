@@ -138,3 +138,14 @@ Just like the vanilla **Mud → Clay** conversion, you can obtain **sulfur spike
 <img width="256" height="256" alt="Sulfur_conversion_1" src="https://github.com/user-attachments/assets/85e9282c-56a0-479e-89cd-da9ac06d9485" />
 <img width="256" height="256" alt="Sulfur_conversion_2" src="https://github.com/user-attachments/assets/d3521122-0e3b-40bb-a2f2-6921296c4614" />
 
+## Cinnabar
+
+Just like Craftinsky's **Coarse Dirt → Dirt** conversion, throw **netherrack** into a **sulfur source** — a water block with a **Potent Sulfur** block underneath.
+
+**Five seconds later, it turns into cinnabar. Stacks work too.**
+
+> [!NOTE]
+> The Potent Sulfur can be 1 to 3 blocks below, as long as there is water in between. Take the item out of the water and the timer resets.
+
+<img width="512" height="207" alt="Cinnabar" src="https://github.com/user-attachments/assets/991e3c12-7f8f-4e22-9684-4068e5e252c6" />
+

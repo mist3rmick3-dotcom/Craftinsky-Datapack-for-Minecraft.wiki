@@ -31,7 +31,18 @@ Gravel itself is fairly easy to get, although it can be expensive early on: put 
 > [!TIP]
 > **Andesite** works in the stonecutter too, if you happen to have some.
 
-<img width="704" height="304" alt="stonecutter" src="https://github.com/user-attachments/assets/b664570d-ea0e-4498-8c55-76fc50a45f52" />
+<img width="512" height="207" alt="stonecutter" src="https://github.com/user-attachments/assets/b664570d-ea0e-4498-8c55-76fc50a45f52" />
+
+## Sand
+
+**Husks** can spawn naturally. When killed by a player, they have a **33% chance** to drop **2 sand** in addition to their normal loot.
+
+Once again you will need a **stonecutter**: put a **clay block** in it to get sand.
+
+> [!NOTE]
+> Prerequisite: you must have obtained **dripstone**. Mud can be turned into clay with it — let water drip from a pointed dripstone onto the mud, and it slowly becomes clay.
+
+<img width="512" height="207" alt="sand" src="https://github.com/user-attachments/assets/760edb7c-5eb0-487c-806c-b8c027403792" />
 
 
 ## Dirt
@@ -47,6 +58,20 @@ Build a tower of coarse dirt, hoe it block by block and mine all the way down…
 > Bubbles, a splash and a level-up sound confirm the conversion.
 
 <img width="512" height="207" alt="Dirt" src="https://github.com/user-attachments/assets/df91588f-04bd-4500-840a-37e0852f0da1" />
+
+## Mud
+
+The old way? Place a dirt block, fill a bottle, click on the dirt, mine the mud. Really tedious — so here is the solution:
+
+**Throw dirt onto a full water cauldron** and wait five seconds. **Stacks work too.**
+
+> [!NOTE]
+> The cauldron empties as it converts: one full cauldron per batch. Refill it with a water bucket for the next one.
+
+> [!TIP]
+> Bubbles and a splash show the conversion running — the level-up sound means your mud is ready.
+
+<img width="512" height="207" alt="Mud" src="https://github.com/user-attachments/assets/a9cc1d5e-b1c3-4688-a24e-ec52e11b5fd8" />
 
 
 ## Obsidian
@@ -96,4 +121,20 @@ A block as useful as ice — well, in some cases. Here is how to get the **magma
 
 <img width="512" height="207" alt="netherack" src="https://github.com/user-attachments/assets/c1bdc270-e2e6-44f3-b613-4aa7e9862749" />
 
+## Sulfur
+
+Just like the vanilla **Mud → Clay** conversion, you can obtain **sulfur spikes** the same way, replacing the mud with a **magma block**:
+
+- The **magma block** turns into **blackstone**.
+- The **pointed dripstone** (tip facing down) turns into a **sulfur spike**.
+- If an empty **cauldron** is placed underneath, it has a small chance of filling with **lava**.
+
+> [!NOTE]
+> The cauldron must be empty and placed 1 to 3 blocks below the spike, with only air in between.
+
+> [!TIP]
+> Look at the magma block or the dripstone tip to start the process — no item needed. It takes a few minutes on average.
+
+<img width="256" height="256" alt="Sulfur_conversion_1" src="https://github.com/user-attachments/assets/85e9282c-56a0-479e-89cd-da9ac06d9485" />
+<img width="256" height="256" alt="Sulfur_conversion_2" src="https://github.com/user-attachments/assets/d3521122-0e3b-40bb-a2f2-6921296c4614" />
 

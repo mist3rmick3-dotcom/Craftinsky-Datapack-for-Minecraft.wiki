@@ -42,9 +42,6 @@ Each log costs **1 durability point** on the axe, divided by the Unbreaking leve
 > [!IMPORTANT]
 > If the axe would break on that cut, the felling is cancelled: you simply break the single log. No axe is lost.
 
-| <img width="32" height="32" alt="poplar" src="https://github.com/user-attachments/assets/b092527f-0216-45a7-aa15-1e3f7f1376a7" /> Poplar Leaves | <img width="32" height="32" alt="dark oak" src="https://github.com/user-attachments/assets/455e2c27-4ffb-48cc-94c7-f08501b6d221" /> Dark Oak Sapling |
-| <img width="32" height="32" alt="dark oak" src="https://github.com/user-attachments/assets/dda2e8ca-5bd3-4748-a16b-80f70001ca0c" /> Dark Oak Leaves | <img width="32" height="32" alt="jungle" src="https://github.com/user-attachments/assets/4ba87ae0-c70e-4efc-bdb6-8bff64df581a" /> Jungle Sapling |
-
 ```text
 Oak → Birch → Spruce → Acacia → Cherry → Pale Oak → Poplar → Dark Oak → Jungle
 ```

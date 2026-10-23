@@ -35,3 +35,35 @@ Building a Nether portal with lava is dangerous — and rather than handing you 
 
 <img width="512" height="207" alt="obsidian" src="https://github.com/user-attachments/assets/47ea3bb3-15dd-443b-b127-e1a10a0ab11e" />
 
+## Ice
+
+**Strays** can spawn naturally. When killed by a player, they have a **33% chance** to drop a **snowball** in addition to their normal loot.
+
+Some farms require **ice**. Once you have gathered enough snowballs, craft a **snow block** and use it on a cauldron:
+
+1. Fill a **cauldron** with water.
+2. **Right-click the water cauldron with a snow block**: the water freezes and an ice block appears.
+3. **Right-click the ice again** to collect it as an item.
+
+> [!NOTE]
+> Each ice block uses one cauldron of water — fill it again with a water bucket for the next one.
+
+> [!TIP]
+> You can also build a **snow golem**: it leaves a trail of snow behind it, which you can shovel up for snowballs.
+
+<img width="512" height="207" alt="ice" src="https://github.com/user-attachments/assets/8d0d6fe3-1231-4e5e-9459-f721ffd4abca" />
+
+## Magma Block
+
+A block as useful as ice — well, in some cases. Here is how to get the **magma block**, and you already know the drill:
+
+1. Fill a **cauldron** with lava.
+2. **Right-click the lava cauldron with netherrack**: the lava cools into a magma block.
+3. **Right-click the magma block again** to collect it as an item.
+
+> [!NOTE]
+> Each magma block uses one cauldron of lava — refill it with a lava bucket for the next one.
+
+<img width="512" height="207" alt="netherack" src="https://github.com/user-attachments/assets/c1bdc270-e2e6-44f3-b613-4aa7e9862749" />
+
+

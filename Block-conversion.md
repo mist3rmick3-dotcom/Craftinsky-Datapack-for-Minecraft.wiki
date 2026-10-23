@@ -19,6 +19,36 @@ Falling spore particles, a splash sound and moss sounds mark each step.
 <img width="512" height="256" alt="2026-10-22_23 52 08" src="https://github.com/user-attachments/assets/114b0303-f5db-4815-93ff-103e0dbb9c02" />
 <img width="512" height="256" alt="2026-10-22_23 59 11" src="https://github.com/user-attachments/assets/752b8675-f002-4297-851d-b648c4dd7e38" />
 
+## Gravel
+
+Dirt is pretty rare in Skyblock, but there is a recipe that turns **dirt + gravel** into **coarse dirt**.
+
+Gravel itself is fairly easy to get, although it can be expensive early on: put **smooth stone** in a **stonecutter**. Having been cooked twice, the stone is nicely weakened — much easier to cut up.
+
+> [!NOTE]
+> 2 dirt + 2 gravel give 4 coarse dirt, then throw them in water to get dirt back (see **Dirt**).
+
+> [!TIP]
+> **Andesite** works in the stonecutter too, if you happen to have some.
+
+<img width="704" height="304" alt="stonecutter" src="https://github.com/user-attachments/assets/b664570d-ea0e-4498-8c55-76fc50a45f52" />
+
+
+## Dirt
+
+Build a tower of coarse dirt, hoe it block by block and mine all the way down… that's over. Now all you have to do is:
+
+**Throw coarse dirt into water** (source or flowing) and let the magic happen. **Stacks work too.**
+
+> [!NOTE]
+> Five seconds in the water and the whole stack turns into dirt. If the item leaves the water, the timer resets.
+
+> [!TIP]
+> Bubbles, a splash and a level-up sound confirm the conversion.
+
+<img width="512" height="207" alt="Dirt" src="https://github.com/user-attachments/assets/df91588f-04bd-4500-840a-37e0852f0da1" />
+
+
 ## Obsidian
 
 Building a Nether portal with lava is dangerous — and rather than handing you the obsidian it takes, here is how to make your own:

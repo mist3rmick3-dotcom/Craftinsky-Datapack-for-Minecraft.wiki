@@ -12,6 +12,19 @@ Breaking a leaf block has a **small chance** to drop the sapling of the *next* w
 | <img width="32" height="32" alt="cherry" src="https://github.com/user-attachments/assets/e324fc88-1926-41e0-8867-9a36301cfa8b" /> Cherry Leaves | <img width="32" height="32" alt="pale oak" src="https://github.com/user-attachments/assets/14a754cf-f91d-45eb-88c7-c39f4aca71b5" /> Pale Oak Sapling |
 | <img width="32" height="32" alt="pale oak" src="https://github.com/user-attachments/assets/686576e2-70fd-4a8d-9ccb-cc1a133151c5" /> Pale Oak Leaves | <img width="32" height="32" alt="poplar" src="https://github.com/user-attachments/assets/86c813ed-c241-49dc-89b4-c869b604b7c1" /> Poplar Sapling |
 
+> [!IMPORTANT]
+> If the axe would break on that cut, the felling is cancelled: you simply break the single log. No axe is lost.
+
+```text
+Oak → Birch → Spruce → Acacia → Cherry → Pale Oak → Poplar → Dark Oak → Jungle
+```
+
+> [!TIP]
+> To get a **Cherry Sapling**, apply **pink dye** to an **Acacia Sapling**.
+
+> [!NOTE]
+> The drop is a bonus: the leaf block still gives its normal loot.
+
 # Lumberjack
 
 > Chop one log, and the whole tree comes down.
@@ -38,16 +51,3 @@ The pack checks that the trunk is surrounded by leaves before felling (at least 
 ## Durability
 
 Each log costs **1 durability point** on the axe, divided by the Unbreaking level).
-
-> [!IMPORTANT]
-> If the axe would break on that cut, the felling is cancelled: you simply break the single log. No axe is lost.
-
-```text
-Oak → Birch → Spruce → Acacia → Cherry → Pale Oak → Poplar → Dark Oak → Jungle
-```
-
-> [!TIP]
-> To get a **Cherry Sapling**, apply **pink dye** to an **Acacia Sapling**.
-
-> [!NOTE]
-> The drop is a bonus: the leaf block still gives its normal loot.

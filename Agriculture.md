@@ -37,3 +37,36 @@ There are no lush caves in a Skyblock world, so glow berries come from **witches
 <img width="512" height="256" alt="2026-10-22_23 40 06" src="https://github.com/user-attachments/assets/7411a756-1f21-4dbc-961f-26bdb11acfe4" />
 <img width="512" height="256" alt="2026-10-22_23 40 34" src="https://github.com/user-attachments/assets/3e31fe77-90c4-40ea-8282-a0af8fccfe28" />
 
+## Mushrooms
+
+Trying to cure Zombie Villagers by hoping a witch throws a **Potion of Weakness** at you — so you can reach them without dying — is hard. You might as well brew the potion yourself.
+
+Mushrooms are far easier: just let the composter's mycelium spread.
+
+### Setting it up
+
+1. Surround a **composter** with **mud** (1 to 8 blocks, at least one touching a side).
+2. Fill the composter to the top (**level 8**).
+3. **Do not collect the bone meal** — leave it full.
+4. **Look at the composter** to start the process.
+
+### What happens
+
+| Time | Result |
+|:--|:--|
+| 5 minutes | The mud turns into **mycelium** |
+| 10 minutes | **Mushrooms** pop out (up to 8) and the mycelium turns into **coarse dirt** |
+
+> [!NOTE]
+> Starting the process empties the composter, so no bone meal. Refill it to level 8 for another cycle.
+
+> [!IMPORTANT]
+> The mud is used up: it becomes coarse dirt. You need fresh mud for every batch.
+
+> [!TIP]
+> Each mud block gives one mushroom, red or brown depending on its position.
+
+<img width="256" height="256" alt="composter_mud" src="https://github.com/user-attachments/assets/f236b571-e0a9-4ae7-a1af-0e2df8552612" />
+<img width="256" height="256" alt="composter_mycelium" src="https://github.com/user-attachments/assets/9b380c9b-0ae1-48f9-9b4b-7aee4c5b0cbd" />
+<img width="256" height="256" alt="composter_coarse dirt" src="https://github.com/user-attachments/assets/eabe7488-3196-4bee-9014-5ab4578d9b87" />
+

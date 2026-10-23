@@ -1,5 +1,5 @@
 # Hoe
-### Breaking **Short Grass** with different types of **hoe** gives you a chance to obtain a new **crop**.
+Breaking **Short Grass** with different types of **hoe** gives you a chance to obtain a new **crop**.
 ### <img width="32" height="32" alt="wh" src="https://github.com/user-attachments/assets/e43ed8a4-22e0-4d47-9d57-2db21d0516d1" /> Woodent hoe.
 <img width="512" height="207" alt="Wooden_hoe" src="https://github.com/user-attachments/assets/03b436bb-bcfb-4db9-8f19-29cc5fbd42f1" />
 

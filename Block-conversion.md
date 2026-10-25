@@ -136,5 +136,5 @@ Just like the **Sulfur** conversion, you can grow an **ice crystal** the same wa
 
 > [!TIP]
 > Look at the blue ice or the dripstone block to start the process — no item needed. It takes about 6 min 30 s on average.
-<img width="512" height="207" alt="2026-10-25_18 53 26" src="https://github.com/user-attachments/assets/87e87d57-667d-43e5-b706-e2f962f864d4" />
-<img width="512" height="207" alt="2026-10-25_19 04 50" src="https://github.com/user-attachments/assets/9b1ad199-351f-409f-b2aa-611de1924338" />
+<img width="512" height="256" alt="2026-10-25_18 53 26" src="https://github.com/user-attachments/assets/87e87d57-667d-43e5-b706-e2f962f864d4" />
+<img width="512" height="256" alt="2026-10-25_19 04 50" src="https://github.com/user-attachments/assets/9b1ad199-351f-409f-b2aa-611de1924338" />

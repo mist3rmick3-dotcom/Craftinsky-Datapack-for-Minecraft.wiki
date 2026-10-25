@@ -120,32 +120,21 @@ A block as useful as ice — well, in some cases. Here is how to get the **magma
 > Each magma block uses one cauldron of lava — refill it with a lava bucket for the next one.
 
 <img width="512" height="207" alt="netherack" src="https://github.com/user-attachments/assets/c1bdc270-e2e6-44f3-b613-4aa7e9862749" />
-
-## Sulfur
-
-Just like the vanilla **Mud → Clay** conversion, you can obtain **sulfur spikes** the same way, replacing the mud with a **magma block**:
-
-- The **magma block** turns into **blackstone**(**deepslate** since 26.4-snapshot-5).
-- The **pointed dripstone** (tip facing down) turns into a **sulfur spike**.
-- If an empty **cauldron** is placed underneath, it has a small chance of filling with **lava**.
-
-> [!NOTE]
-> The cauldron must be empty and placed 1 to 3 blocks below the spike, with only air in between.
-
-> [!TIP]
-> Look at the magma block or the dripstone tip to start the process — no item needed. It takes a few minutes on average.
-
-<img width="256" height="256" alt="Sulfur_conversion_1" src="https://github.com/user-attachments/assets/85e9282c-56a0-479e-89cd-da9ac06d9485" />
-<img width="256" height="256" alt="Sulfur_conversion_2" src="https://github.com/user-attachments/assets/d3521122-0e3b-40bb-a2f2-6921296c4614" />
-
-## Cinnabar
-
-Just like Craftinsky's **Coarse Dirt → Dirt** conversion, throw **netherrack** into a **sulfur source** — a water block with a **Potent Sulfur** block underneath.
-
-**Five seconds later, it turns into cinnabar. Stacks work too.**
-
-> [!NOTE]
-> The Potent Sulfur can be 1 to 3 blocks below, as long as there is water in between. Take the item out of the water and the timer resets.
-
 <img width="512" height="207" alt="Cinnabar" src="https://github.com/user-attachments/assets/991e3c12-7f8f-4e22-9684-4068e5e252c6" />
 
+## Ice crystal
+
+Just like the **Sulfur** conversion, you can grow an **ice crystal** the same way, replacing the magma block with **blue ice**:
+
+- The **blue ice** turns into **brittle ice** (it cracks when you walk on it, and drops nothing without Silk Touch).
+- The **dripstone block** stays in place and can be reused.
+- An **ice crystal** forms under the dripstone block.
+- If an empty **cauldron** is placed underneath, it has a **25%** chance of filling with **powder snow**.
+
+> [!NOTE]
+> The cauldron must be empty and placed 1 to 3 blocks below the crystal, with only air in between.
+
+> [!TIP]
+> Look at the blue ice or the dripstone block to start the process — no item needed. It takes about 6 min 30 s on average.
+<img width="512" height="207" alt="2026-10-25_18 53 26" src="https://github.com/user-attachments/assets/87e87d57-667d-43e5-b706-e2f962f864d4" />
+<img width="512" height="207" alt="2026-10-25_19 04 50" src="https://github.com/user-attachments/assets/9b1ad199-351f-409f-b2aa-611de1924338" />

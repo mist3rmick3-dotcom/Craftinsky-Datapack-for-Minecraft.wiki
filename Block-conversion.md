@@ -125,7 +125,7 @@ A block as useful as ice — well, in some cases. Here is how to get the **magma
 
 Just like the vanilla **Mud → Clay** conversion, you can obtain **sulfur spikes** the same way, replacing the mud with a **magma block**:
 
-- The **magma block** turns into **blackstone**.
+- The **magma block** turns into **blackstone**(**deepslate** since 26.4-snapshot-5).
 - The **pointed dripstone** (tip facing down) turns into a **sulfur spike**.
 - If an empty **cauldron** is placed underneath, it has a small chance of filling with **lava**.
 

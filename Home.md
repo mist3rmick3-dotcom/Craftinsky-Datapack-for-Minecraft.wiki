@@ -1,5 +1,3 @@
-## [Under Construct, check Discord servers for more tips ]
-
 # CraftinSky — Datapack Overview
 https://discord.gg/umMeHjHn2
 

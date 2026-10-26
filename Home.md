@@ -7,31 +7,31 @@ CraftinSky is a datapack designed to enrich the survival experience in Vanilla S
 
 Its goal is to make progression more lively, more gradual and more enjoyable, by adding useful mechanics that are coherent with the limited starting point of a Skyblock world.
 
-### Overall content
+## Categories
 
-### Survival improvements
-Systems designed to support the player from their very first resources, without making the beginning too easy.
+| Category | What it covers |
+|:--|:--|
+| [Agriculture](https://github.com/mist3rmick3-dotcom/Craftinsky-Datapack-for-Minecraft/wiki/Agriculture) | Hoes on short grass, glow berries, mushrooms |
+| [Block conversion](https://github.com/mist3rmick3-dotcom/Craftinsky-Datapack-for-Minecraft/wiki/Block-conversion) | Moss, gravel, sand, dirt, mud, obsidian, ice, magma, ice crystal |
+| [Crafting](https://github.com/mist3rmick3-dotcom/Craftinsky-Datapack-for-Minecraft/wiki/crafting) | Custom recipes: stone variants, dripstone, nylium, nether wart, blaze powder, redstone, cobblestone generators |
+| [Forestry](https://github.com/mist3rmick3-dotcom/Craftinsky-Datapack-for-Minecraft/wiki/Forestry) | Sapling progression and the lumberjack |
+| [Structure](https://github.com/mist3rmick3-dotcom/Craftinsky-Datapack-for-Minecraft/wiki/Structure) | The copper farm |
 
-### Farming and fertilisation
-New conversions and interactions involving dirt, water, mushrooms and mud, to diversify agricultural production.
+## Install
 
-### More wood
-New mechanics allow you to gradually obtain every available wood variety.
+- **Survival map** — the `Craftinsky_V1.XX` folder contains the Skyblock map with the datapack built in. Copy it into your `saves` folder.
+- **Test map** — the `Pack test` folder lets you try every mechanic in game, mostly through command blocks. Copy it into your `saves` folder too.
 
-### Resource generation
-Block production or transformation systems, tailored to the constraints of a Skyblock world.
+> [!NOTE]
+> CraftinSky requires **Minecraft 26.4-snapshot-5** or newer.
 
-### Mobs and loots
-Adjusted behaviours and rewards to make encounters and trades more relevant.
+## What's new in 1.7.1
 
-### Quality of life
-Sounds, particles, interactions and visual feedback added to make the mechanics clearer and more immersive.
+- **Ice crystal** — blue ice on a dripstone block grows an ice crystal, leaves brittle ice, and can fill a cauldron with powder snow.
+- **Copper farm** — 3 Drowned around a copper chest spawn a copper golem.
+- **Sulfur** — the conversion now gives **deepslate** instead of blackstone.
 
-### In short
-CraftinSky aims to improve Skyblock survival by adding useful, progressive and coherent content: farming, wood, resources, exploration and gameplay experience, without altering the fundamentals of Minecraft.
+## Links
 
-### Survival map
-The craftinsky_V1.XX folder contains the Minecraft Skyblock survival map, with the datapack built in. After downloading or cloning the repository, copy this folder into the saves directory of your Minecraft installation.
-
-### Test map
-The Pack test folder contains a Minecraft map that lets you test CraftinSky's additions directly in game, notably through command blocks. After downloading or cloning the repository, copy this folder into the saves directory of your Minecraft installation.
+- [GitHub repository](https://github.com/mist3rmick3-dotcom/Craftinsky-Datapack-for-Minecraft)
+- [Discord](https://discord.gg/umMeHjHn2)

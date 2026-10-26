@@ -40,7 +40,7 @@ Gravel itself is fairly easy to get, although it can be expensive early on: put 
 Once again you will need a **stonecutter**: put a **clay block** in it to get sand.
 
 > [!NOTE]
-> Prerequisite: you must have obtained **dripstone**. Mud can be turned into clay with it — let water drip from a pointed dripstone onto the mud, and it slowly becomes clay.
+> Prerequisite: you must have obtained **dripstone**. Mud can be turned into clay with it.
 
 <img width="512" height="207" alt="sand" src="https://github.com/user-attachments/assets/760edb7c-5eb0-487c-806c-b8c027403792" />
 

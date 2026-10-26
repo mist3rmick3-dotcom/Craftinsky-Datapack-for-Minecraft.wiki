@@ -23,7 +23,13 @@ Its goal is to make progression more lively, more gradual and more enjoyable, by
 - **Test map** — the `Pack test` folder lets you try every mechanic in game, mostly through command blocks. Copy it into your `saves` folder too.
 
 > [!NOTE]
-> CraftinSky requires **Minecraft 26.4-snapshot-5** or newer.
+> Compatibility
+
+**Minecraft 11.21**
+
+**Minecraft 26.3**
+
+**Minecraft 26.4-snapshot-5**
 
 ## What's new in 1.7.1
 

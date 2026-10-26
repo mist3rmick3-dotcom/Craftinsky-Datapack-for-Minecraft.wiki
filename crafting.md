@@ -30,6 +30,7 @@
 
 ### Redstone
 **Cook in Blast furnace**
+
 <img width="352" height="165" alt="redstone" src="https://github.com/user-attachments/assets/0597f547-f193-44c7-ab66-b696365efae5" />
 
 

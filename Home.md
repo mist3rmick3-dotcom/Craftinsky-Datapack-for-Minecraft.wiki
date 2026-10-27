@@ -1,4 +1,4 @@
-## CraftinSky — Datapack Overview
+## CraftinSky —  Datapack Overview
 https://discord.gg/umMeHjHn2
 
 CraftinSky is a datapack designed to enrich the survival experience in Vanilla Skyblock, while preserving the spirit of Minecraft gameplay.

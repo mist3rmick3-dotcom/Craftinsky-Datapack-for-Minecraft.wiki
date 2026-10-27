@@ -21,7 +21,7 @@ Breaking **Short Grass** with different types of **hoe** gives you a chance to o
 ### <img width="32" height="32" alt="nh" src="https://github.com/user-attachments/assets/6f2fb109-5565-462d-ae62-795dbddf0b68" /> Netherite hoe.
 <img width="512" height="207" alt="Netherite_hoe" src="https://github.com/user-attachments/assets/8bbdd7d0-3204-4e92-a5cc-6c3d40b29ee2" />
 
-## Glow Berries
+### Glow Berries
 
 There are no lush caves in a Skyblock world, so glow berries come from **witches**:
 
@@ -37,7 +37,7 @@ There are no lush caves in a Skyblock world, so glow berries come from **witches
 <img width="512" height="256" alt="2026-10-22_23 40 06" src="https://github.com/user-attachments/assets/7411a756-1f21-4dbc-961f-26bdb11acfe4" />
 <img width="512" height="256" alt="2026-10-22_23 40 34" src="https://github.com/user-attachments/assets/3e31fe77-90c4-40ea-8282-a0af8fccfe28" />
 
-## Mushrooms
+### Mushrooms
 
 Trying to cure Zombie Villagers by hoping a witch throws a **Potion of Weakness** at you — so you can reach them without dying — is hard. You might as well brew the potion yourself.
 

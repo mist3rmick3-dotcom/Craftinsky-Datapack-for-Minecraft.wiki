@@ -10,10 +10,10 @@
 ### Pointed Driptstone
 <img width="352" height="165" alt="Pointed_dritpstone" src="https://github.com/user-attachments/assets/22be3fa3-8ab4-4eab-8418-0007d0bbd2b8" />
 
-### Cobblestone generator Tiers 1
+### Cobblestone generator T1
 <img width="352" height="165" alt="Cobblestone_generator" src="https://github.com/user-attachments/assets/198cef20-4b0c-4a91-9a95-99c99fdacf53" />
 
-### Cobblestone generator Tiers 2
+### Cobblestone generator T2
 <img width="352" height="165" alt="Cobblestone_generator_T2" src="https://github.com/user-attachments/assets/25e74938-b87d-49f4-bec9-749e1ddabfdd" />
 
 ### Crimson Nylium

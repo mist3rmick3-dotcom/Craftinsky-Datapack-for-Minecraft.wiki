@@ -1,4 +1,4 @@
-# Sapling progression
+## Sapling progression
 
 Not every wood type is available from the start — each one unlocks the next.
 
@@ -25,7 +25,7 @@ Oak → Birch → Spruce → Acacia → Cherry → Pale Oak → Poplar → Dark 
 > [!NOTE]
 > The drop is a bonus: the leaf block still gives its normal loot.
 
-# Lumberjack
+## Lumberjack
 
 > Chop one log, and the whole tree comes down.
 

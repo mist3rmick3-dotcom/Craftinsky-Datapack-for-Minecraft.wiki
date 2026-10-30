@@ -123,6 +123,8 @@ A block as useful as ice — well, in some cases. Here is how to get the **magma
 
 ## Sulfur
 
+_Since Craftinsky V1.7 for Minecraft 26.3_
+
 Just like the vanilla **Mud → Clay** conversion, you can obtain **sulfur spikes** the same way, replacing the mud with a **magma block**:
 
 - The **magma block** turns into **deepslate**.
@@ -141,6 +143,8 @@ Just like the vanilla **Mud → Clay** conversion, you can obtain **sulfur spike
 
 ## Cinnabar
 
+_Since Craftinsky V1.7 for Minecraft 26.3_
+
 Just like Craftinsky's **Coarse Dirt → Dirt** conversion, throw **netherrack** into a **sulfur source** — a water block with a **Potent Sulfur** block underneath.
 
 **Five seconds later, it turns into cinnabar. Stacks work too.**
@@ -154,6 +158,8 @@ Just like Craftinsky's **Coarse Dirt → Dirt** conversion, throw **netherrack**
 <img width="512" height="207" alt="Cinnabar" src="https://github.com/user-attachments/assets/991e3c12-7f8f-4e22-9684-4068e5e252c6" />
 
 ## Ice crystal
+
+_Since Craftinsky V1.71 for Minecraft 26.4-snapshot-5_
 
 Just like the **Sulfur** conversion, you can grow an **ice crystal** the same way, replacing the magma block with **blue ice**:
 
@@ -172,6 +178,8 @@ Just like the **Sulfur** conversion, you can grow an **ice crystal** the same wa
 
 ## Amethyst
 
+_Since Craftinsky V1.72 for Minecraft 26.4-snapshot-6_
+
 No geode needed: amethyst shards come from **redstone** and **lapis**.
 
 **Throw redstone dust into water**, with a **potent sulfur block 1 to 3 blocks below** the water (source or flowing), and drop **lapis lazuli** within 3 blocks. **Stacks work too.**
@@ -187,6 +195,9 @@ After **5 seconds**, each redstone dust gives an **amethyst shard**, and each sh
 <img width="512" height="288" alt="2026-10-30_10 51 15" src="https://github.com/user-attachments/assets/2ba34997-248a-45c7-9eff-45f440800ae5" />
 <img width="512" height="288" alt="2026-10-30_10 51 38" src="https://github.com/user-attachments/assets/f150797f-152a-4531-9b50-2db866be0127" />
 
+## Budding Amethyst
+
+_Since Craftinsky V1.72 for Minecraft 26.4-snapshot-6_
 
 Want **budding amethyst** as well? Build a **3×3 of amethyst blocks**, place a **lightning rod** on the centre block and wait for a strike: the whole layer turns into budding amethyst.
 

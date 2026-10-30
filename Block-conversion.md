@@ -15,9 +15,9 @@ Falling spore particles, a splash sound and moss sounds mark each step.
 
 > [!TIP]
 > Look at the **cave vines** to start the process.
-<img width="512" height="256" alt="2026-10-22_23 45 58" src="https://github.com/user-attachments/assets/39e859f0-665d-4bb2-9229-eef78158375e" />
-<img width="512" height="256" alt="2026-10-22_23 52 08" src="https://github.com/user-attachments/assets/114b0303-f5db-4815-93ff-103e0dbb9c02" />
-<img width="512" height="256" alt="2026-10-22_23 59 11" src="https://github.com/user-attachments/assets/752b8675-f002-4297-851d-b648c4dd7e38" />
+<img width="512" height="288" alt="2026-10-22_23 45 58" src="https://github.com/user-attachments/assets/39e859f0-665d-4bb2-9229-eef78158375e" />
+<img width="512" height="288" alt="2026-10-22_23 52 08" src="https://github.com/user-attachments/assets/114b0303-f5db-4815-93ff-103e0dbb9c02" />
+<img width="512" height="288" alt="2026-10-22_23 59 11" src="https://github.com/user-attachments/assets/752b8675-f002-4297-851d-b648c4dd7e38" />
 
 ## Gravel
 
@@ -31,7 +31,7 @@ Gravel itself is fairly easy to get, although it can be expensive early on: put 
 > [!TIP]
 > **Andesite** works in the stonecutter too, if you happen to have some.
 
-<img width="512" height="207" alt="stonecutter" src="https://github.com/user-attachments/assets/b664570d-ea0e-4498-8c55-76fc50a45f52" />
+<img width="512" height="221" alt="stonecutter" src="https://github.com/user-attachments/assets/b664570d-ea0e-4498-8c55-76fc50a45f52" />
 
 ## Sand
 
@@ -42,7 +42,7 @@ Once again you will need a **stonecutter**: put a **clay block** in it to get sa
 > [!NOTE]
 > Prerequisite: you must have obtained **dripstone**. Mud can be turned into clay with it.
 
-<img width="512" height="207" alt="sand" src="https://github.com/user-attachments/assets/760edb7c-5eb0-487c-806c-b8c027403792" />
+<img width="512" height="221" alt="sand" src="https://github.com/user-attachments/assets/760edb7c-5eb0-487c-806c-b8c027403792" />
 
 
 ## Dirt
@@ -132,8 +132,8 @@ Just like the vanilla **Mud → Clay** conversion, you can obtain **sulfur spike
 > [!NOTE]
 > The cauldron must be empty and placed 1 to 3 blocks below the spike, with only air in between.
 
-<img width="512" height="256" alt="2026-10-30_11 48 27" src="https://github.com/user-attachments/assets/f7d2a5d0-e345-4cf7-9b72-b7f03eef9e55" />
-<img width="512" height="256" alt="2026-10-30_11 43 05" src="https://github.com/user-attachments/assets/fff71234-048f-49b9-b013-65d8d95209ac" />
+<img width="512" height="288" alt="2026-10-30_11 48 27" src="https://github.com/user-attachments/assets/f7d2a5d0-e345-4cf7-9b72-b7f03eef9e55" />
+<img width="512" height="288" alt="2026-10-30_11 43 05" src="https://github.com/user-attachments/assets/fff71234-048f-49b9-b013-65d8d95209ac" />
 
 
 > [!TIP]
@@ -167,8 +167,8 @@ Just like the **Sulfur** conversion, you can grow an **ice crystal** the same wa
 
 > [!TIP]
 > Look at the blue ice or the dripstone block to start the process — no item needed. It takes about 6 min 30 s on average.
-<img width="512" height="256" alt="2026-10-25_18 53 26" src="https://github.com/user-attachments/assets/87e87d57-667d-43e5-b706-e2f962f864d4" />
-<img width="512" height="256" alt="2026-10-25_19 04 50" src="https://github.com/user-attachments/assets/9b1ad199-351f-409f-b2aa-611de1924338" />
+<img width="512" height="288" alt="2026-10-25_18 53 26" src="https://github.com/user-attachments/assets/87e87d57-667d-43e5-b706-e2f962f864d4" />
+<img width="512" height="288" alt="2026-10-25_19 04 50" src="https://github.com/user-attachments/assets/9b1ad199-351f-409f-b2aa-611de1924338" />
 
 ## Amethyst
 
@@ -184,8 +184,8 @@ After **5 seconds**, each redstone dust gives an **amethyst shard**, and each sh
 > [!TIP]
 > Red and blue dust show the conversion running, a splash marks the start, and the amethyst chime means your shards are ready.
 
-<img width="512" height="256" alt="2026-10-30_10 51 15" src="https://github.com/user-attachments/assets/2ba34997-248a-45c7-9eff-45f440800ae5" />
-<img width="512" height="256" alt="2026-10-30_10 51 38" src="https://github.com/user-attachments/assets/f150797f-152a-4531-9b50-2db866be0127" />
+<img width="512" height="288" alt="2026-10-30_10 51 15" src="https://github.com/user-attachments/assets/2ba34997-248a-45c7-9eff-45f440800ae5" />
+<img width="512" height="288" alt="2026-10-30_10 51 38" src="https://github.com/user-attachments/assets/f150797f-152a-4531-9b50-2db866be0127" />
 
 
 Want **budding amethyst** as well? Build a **3×3 of amethyst blocks**, place a **lightning rod** on the centre block and wait for a strike: the whole layer turns into budding amethyst.
@@ -196,5 +196,5 @@ Want **budding amethyst** as well? Build a **3×3 of amethyst blocks**, place a 
 > [!TIP]
 > Budding amethyst grows amethyst clusters on its own, which makes shards renewable.
 
-<img width="512" height="256" alt="2026-10-30_10 52 52" src="https://github.com/user-attachments/assets/4b50bf2e-8986-4c46-932a-c81020730fa7" />
-<img width="512" height="256" alt="2026-10-30_10 53 03" src="https://github.com/user-attachments/assets/68680880-b0f9-4e8a-a1c5-1cbb7ef074c0" />
+<img width="512" height="288" alt="2026-10-30_10 52 52" src="https://github.com/user-attachments/assets/4b50bf2e-8986-4c46-932a-c81020730fa7" />
+<img width="512" height="288" alt="2026-10-30_10 53 03" src="https://github.com/user-attachments/assets/68680880-b0f9-4e8a-a1c5-1cbb7ef074c0" />

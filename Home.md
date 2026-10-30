@@ -37,5 +37,22 @@ Its goal is to make progression more lively, more gradual and more enjoyable, by
 
 ## Links
 
+## What's neuw in 1.7.2
+
+Minecraft 26.4-snapshot-6 · data pack format 125.0 → 125.1
+
+New
+
+- Amethyst — redstone + lapis in water above a potent sulfur block gives amethyst shards; lightning on a 3×3 of amethyst blocks turns them into budding amethyst.
+- Calcite — new recipe.
+- Collector advancements — amethyst, calcite, bone block, packed mud, smooth stone.
+
+Changed
+
+- Nether replaced — empty flat nether, no chunks stored.
+- Weather — `the_void` biome now has rain, thunder and lightning.
+- 26.4 only — format 125.0 → 125.1; 26.3 no longer loads.
+- Worlds — skyblock map migrated to snapshot 6, no player data.
+
 - [GitHub repository](https://github.com/mist3rmick3-dotcom/Craftinsky-Datapack-for-Minecraft)
 - [Discord](https://discord.gg/umMeHjHn2)

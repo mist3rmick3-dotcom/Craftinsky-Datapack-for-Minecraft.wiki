@@ -184,7 +184,9 @@ After **5 seconds**, each redstone dust gives an **amethyst shard**, and each sh
 > [!TIP]
 > Red and blue dust show the conversion running, a splash marks the start, and the amethyst chime means your shards are ready.
 
-<img width="512" height="256" alt="2026-10-30_10 52 52" src="https://github.com/user-attachments/assets/4b50bf2e-8986-4c46-932a-c81020730fa7" />
+<img width="512" height="256" alt="2026-10-30_10 51 15" src="https://github.com/user-attachments/assets/2ba34997-248a-45c7-9eff-45f440800ae5" />
+<img width="512" height="256" alt="2026-10-30_10 51 38" src="https://github.com/user-attachments/assets/f150797f-152a-4531-9b50-2db866be0127" />
+
 
 Want **budding amethyst** as well? Build a **3×3 of amethyst blocks**, place a **lightning rod** on the centre block and wait for a strike: the whole layer turns into budding amethyst.
 
@@ -194,4 +196,5 @@ Want **budding amethyst** as well? Build a **3×3 of amethyst blocks**, place a 
 > [!TIP]
 > Budding amethyst grows amethyst clusters on its own, which makes shards renewable.
 
+<img width="512" height="256" alt="2026-10-30_10 52 52" src="https://github.com/user-attachments/assets/4b50bf2e-8986-4c46-932a-c81020730fa7" />
 <img width="512" height="256" alt="2026-10-30_10 53 03" src="https://github.com/user-attachments/assets/68680880-b0f9-4e8a-a1c5-1cbb7ef074c0" />

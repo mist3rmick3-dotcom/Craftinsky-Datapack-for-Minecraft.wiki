@@ -29,9 +29,10 @@
 <img width="352" height="165" alt="Blaze powder" src="https://github.com/user-attachments/assets/eb44919c-6828-417d-aac1-7fe1c0dcfd65" />
 
 ### Redstone
-**Smelt in a Blast furnace**
+_Smelt in a Blast furnace_
 
 <img width="352" height="165" alt="redstone" src="https://github.com/user-attachments/assets/0597f547-f193-44c7-ab66-b696365efae5" />
 
-
+### Calcite
+_Smelt in a Blast furnace_
 

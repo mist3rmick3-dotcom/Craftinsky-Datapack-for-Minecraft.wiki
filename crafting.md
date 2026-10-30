@@ -31,8 +31,15 @@
 ### Redstone
 _Smelt in a Blast furnace_
 
-<img width="352" height="165" alt="redstone" src="https://github.com/user-attachments/assets/0597f547-f193-44c7-ab66-b696365efae5" />
+<img width="352" height="165" alt="redstone" src="https://github.com/user-attachments/assets/72ee10e7-44a1-4a88-8cb4-363a94c97a67" />
 
 ### Calcite
 _Smelt in a Blast furnace_
+
+_Since Craftinsky V1.72 for Minecraft 26.4-snapshot-6_
+
+<img width="352" height="165" alt="calcite" src="https://github.com/user-attachments/assets/2a8ceea6-9d23-4d5c-b926-51abb686eb6e" />
+
+
+
 

@@ -120,6 +120,37 @@ A block as useful as ice — well, in some cases. Here is how to get the **magma
 > Each magma block uses one cauldron of lava — refill it with a lava bucket for the next one.
 
 <img width="512" height="207" alt="netherack" src="https://github.com/user-attachments/assets/c1bdc270-e2e6-44f3-b613-4aa7e9862749" />
+
+## Sulfur
+
+Just like the vanilla **Mud → Clay** conversion, you can obtain **sulfur spikes** the same way, replacing the mud with a **magma block**:
+
+- The **magma block** turns into **deepslate**.
+- The **pointed dripstone** (tip facing down) turns into a **sulfur spike**.
+- If an empty **cauldron** is placed underneath, it has a **25%** chance of filling with **lava**.
+
+> [!NOTE]
+> The cauldron must be empty and placed 1 to 3 blocks below the spike, with only air in between.
+
+<img width="512" height="256" alt="2026-10-30_11 48 27" src="https://github.com/user-attachments/assets/f7d2a5d0-e345-4cf7-9b72-b7f03eef9e55" />
+<img width="512" height="256" alt="2026-10-30_11 43 05" src="https://github.com/user-attachments/assets/fff71234-048f-49b9-b013-65d8d95209ac" />
+
+
+> [!TIP]
+> Look at the magma block or the dripstone tip to start the process — no item needed. It takes about 6 min 30 s on average.
+
+## Cinnabar
+
+Just like Craftinsky's **Coarse Dirt → Dirt** conversion, throw **netherrack** into a **sulfur source** — a water block with a **Potent Sulfur** block underneath.
+
+**Five seconds later, it turns into cinnabar. Stacks work too.**
+
+> [!NOTE]
+> The Potent Sulfur can be 1 to 3 blocks below, as long as there is water in between. Take the item out of the water and the timer resets.
+
+> [!TIP]
+> Sulfur bubbles show the conversion running, a splash starts it, and the level-up sound means your cinnabar is ready.
+
 <img width="512" height="207" alt="Cinnabar" src="https://github.com/user-attachments/assets/991e3c12-7f8f-4e22-9684-4068e5e252c6" />
 
 ## Ice crystal
@@ -138,3 +169,29 @@ Just like the **Sulfur** conversion, you can grow an **ice crystal** the same wa
 > Look at the blue ice or the dripstone block to start the process — no item needed. It takes about 6 min 30 s on average.
 <img width="512" height="256" alt="2026-10-25_18 53 26" src="https://github.com/user-attachments/assets/87e87d57-667d-43e5-b706-e2f962f864d4" />
 <img width="512" height="256" alt="2026-10-25_19 04 50" src="https://github.com/user-attachments/assets/9b1ad199-351f-409f-b2aa-611de1924338" />
+
+## Amethyst
+
+No geode needed: amethyst shards come from **redstone** and **lapis**.
+
+**Throw redstone dust into water**, with a **potent sulfur block 1 to 3 blocks below** the water (source or flowing), and drop **lapis lazuli** within 3 blocks. **Stacks work too.**
+
+After **5 seconds**, each redstone dust gives an **amethyst shard**, and each shard uses up one **lapis lazuli** — 5 redstone + 5 lapis give 5 shards.
+
+> [!NOTE]
+> Not enough lapis? Only the available amount is converted and the remaining redstone stays on the ground. One redstone converts at a time; the timer pauses when no lapis is in range, and only resets if the redstone leaves the water.
+
+> [!TIP]
+> Red and blue dust show the conversion running, a splash marks the start, and the amethyst chime means your shards are ready.
+
+<img width="512" height="256" alt="2026-10-30_10 52 52" src="https://github.com/user-attachments/assets/4b50bf2e-8986-4c46-932a-c81020730fa7" />
+
+Want **budding amethyst** as well? Build a **3×3 of amethyst blocks**, place a **lightning rod** on the centre block and wait for a strike: the whole layer turns into budding amethyst.
+
+> [!NOTE]
+> The rod must sit **directly on top of the amethyst layer** and lightning must actually hit it. In the sky world, rain and thunderstorms come from the `the_void` biome — if they never trigger, quit to title and re-enter the world once.
+
+> [!TIP]
+> Budding amethyst grows amethyst clusters on its own, which makes shards renewable.
+
+<img width="512" height="256" alt="2026-10-30_10 53 03" src="https://github.com/user-attachments/assets/68680880-b0f9-4e8a-a1c5-1cbb7ef074c0" />
